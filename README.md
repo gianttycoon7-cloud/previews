@@ -1,2 +1,5 @@
-# previews
-Free Shopify store redesign previews by GiantTycoon. Open a store's link to see its new homepage and product page.
+# GiantTycoon
+
+Shopify store design and e-commerce growth by GiantTycoon.
+
+If we sent you a link, it opens your free store preview.
