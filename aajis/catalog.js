@@ -1,0 +1,1 @@
+window.CAT={"cur":"$","free":0,"p":{"original":{"t":"Original Tomato Lonsa","p":0,"i":"img/tub-o.webp"},"garlic":{"t":"Garlic Tomato Lonsa","p":0,"i":"img/tub-g.webp"},"spicy-garlic":{"t":"Spicy Garlic Tomato Lonsa","p":0,"i":"img/tub-s.webp"}}}
