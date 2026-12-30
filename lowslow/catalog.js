@@ -1,0 +1,1 @@
+window.CAT={"cur":"$","free":0,"p":{"pack":{"t":"Smoked Puffs Sample Pack","p":20,"i":"img/pack.webp"},"bbq":{"t":"BBQ Rub Cheese Puffs","p":20,"i":"img/bbq.webp"},"jal":{"t":"Jalapeño Rub Cheese Puffs","p":20,"i":"img/jal.webp"},"que":{"t":"Texas Queso Cheese Puffs","p":20,"i":"img/que.webp"}}}
