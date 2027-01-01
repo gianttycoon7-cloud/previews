@@ -1,0 +1,1 @@
+window.CAT={"cur": "$", "free": 100, "p": {"hat": {"t": "Hatteras", "p": 85, "i": "img/h1.webp"}, "bis": {"t": "Biscayne", "p": 85, "i": "img/c1.webp"}, "bim": {"t": "Bimini", "p": 85, "i": "img/b1.webp"}, "wye": {"t": "Wyecreeks", "p": 85, "i": "img/w1.webp"}}};
